@@ -1,9 +1,7 @@
-"promo": {
-  "id": 1,
-  "enabled": true,
-  "min_launches": 2,
-  "title": "Подпишись на наш Telegram",
-  "message": "Там выходят свежие версии, новости по работе радара и можно предложить свою идею.",
-  "button_text": "Перейти в канал",
-  "url": "https://t.me/radarkef"
+{
+  "min_version_code": 1,
+  "latest_version_code": 137,
+  "latest_version_name": "1.37-beta",
+  "download_url": "https://t.me/radarkef",
+  "message": "Вышло обязательное обновление. Старая версия больше не поддерживается."
 }
