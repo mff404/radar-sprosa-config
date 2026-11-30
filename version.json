@@ -1,9 +1,9 @@
 {
-  "min_version_code": 138,
-  "latest_version_code": 138,
-  "latest_version_name": "1.38-beta",
-  "download_url": "https://github.com/mff404/radar-sprosa-config/releases/download/v1.38-beta/kartasprosa_1.38_beta.apk",
-  "message": "Вышло обязательное обновление 1.38-beta: цифра кэфа в статус-баре, обновлённая шторка и усиленный режим виджета. Старая версия больше не поддерживается.",
+  "min_version_code": 139,
+  "latest_version_code": 139,
+  "latest_version_name": "1.39-beta",
+  "download_url": "https://github.com/mff404/radar-sprosa-config/releases/download/v1.39-beta/kartasprosa_1.39_beta.apk",
+  "message": "Вышло обновление 1.39-beta: автообновление внутри приложения и уведомления о новостях.",
   "promo": {
     "id": 1,
     "enabled": true,
