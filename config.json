@@ -3,10 +3,10 @@
   "latest_version_code": 9999,
   "latest_version_name": "1.0.0",
   "download_url": "https://github.com/mff404/radar-sprosa-config/releases/download/radarsprosa-v1.0.0/app-direct-release-v1.0.0.apk",
-  "message": "Тестирование 1.40-beta завершено. Вышел релиз «Радар Спроса» v1.0.0 — он установится рядом как отдельное приложение, после чего старую бету можно удалить. Новости и обновления: t.me/radarsprosa",
+  "message": "Старая версия 1.40-beta отключена. Скачайте новый «Радар Спроса» v1.0.0 — он установится как отдельное приложение, после чего старую версию можно удалить.",
   "promo": {
     "id": 2,
-    "enabled": true,
+    "enabled": false,
     "min_launches": 1,
     "title": "Подпишись на наш Telegram",
     "message": "Там выходят свежие версии, новости по работе радара и можно предложить свою идею.",
